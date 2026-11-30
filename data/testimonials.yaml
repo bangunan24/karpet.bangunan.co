@@ -1,25 +1,26 @@
 testimonials:
   - avatar: /images/admin/avatar1.png
-    name: Andi
+    name: Rio
     message: >-
-      Saya membeli karpet dari karpet.bangunan.co untuk ruang ibadah di rumah
-      saya, dan hasilnya luar biasa. Mutu karpet sangat bagus dan lembut.
+      Saya membeli karpet dari karpet.bangunan.co untuk musholla di rumah saya,
+      dan hasilnya sangat memuaskan. Kualitas karpet berkualitas tinggi dan
+      lembut.
     response: Kami menghargai kepercayaan Anda. Terima kasih telah memilih karpet kami!
     rating: 4
   - avatar: /images/admin/avatar2.png
-    name: Siti
+    name: Fitri
     message: >-
-      Saya senang dengan layanan karpet.bangunan.co, karpetnya nyaman dan
-      membuat ruang ibadah lebih indah.
+      karpet.bangunan.co sangat membantu dalam memilih karpet untuk masjid kami.
+      Karpet yang kami pilih sangat nyaman dan mempercantik di area sholat.
     response: >-
-      Terima kasih atas kepercayaan Anda. Kami senang dapat membantu memperindah
-      ruang ibadah Anda!
+      Kami sangat menghargai ulasan Anda. Senang mendengar bahwa Anda puas
+      dengan karpet yang kami sediakan.
     rating: 4
   - avatar: /images/admin/avatar3.png
-    name: Joko
+    name: Deni
     message: >-
-      Karpet dari karpet.bangunan.co berkualitas dan sesuai dengan kebutuhan
-      musholla rumah saya. Pengirimannya juga cepat.
+      Karpet dari karpet.bangunan.co berkualitas dan cocok untuk musholla di
+      rumah saya. Proses pembelian dan pengantaran juga efisien.
     response: >-
       Terima kasih! Kami berkomitmen untuk menyediakan karpet berkualitas dan
       sesuai dengan kebutuhan Anda.
@@ -27,24 +28,26 @@ testimonials:
   - avatar: /images/admin/avatar4.png
     name: Deni
     message: >-
-      Karpet yang saya pesan dari karpet.bangunan.co sangat cocok dengan desain
+      Karpet yang saya pesan dari karpet.bangunan.co tepat dengan desain
       musholla saya dan empuk.
     response: >-
-      Senang mendengar Anda puas dengan produk kami, Andi. Terima kasih atas
+      Senang mendengar Anda puas dengan produk kami, Eko. Terima kasih atas
       kepercayaannya!
     rating: 4
   - avatar: /images/admin/avatar5.png
     name: Rina
     message: >-
-      Saya terkesan dengan karpet dari karpet.bangunan.co, kualitas dan
-      kenyamanannya hebat.
-    response: Kami sangat menghargai ulasan Anda. Terima kasih atas kepercayaannya!
+      Pelayanan karpet.bangunan.co luar biasa. Karpet yang saya pasang di
+      musholla kantor sangat berkualitas dan sesuai dengan harapan saya.
+    response: >-
+      Terima kasih! Kami senang dapat membantu memperindah musholla kantor Anda
+      dengan karpet unggul.
     rating: 4
   - avatar: /images/admin/avatar6.png
-    name: Galih
+    name: Rio
     message: >-
-      Karpet dari karpet.bangunan.co sangat sesuai dengan desain musholla di
-      rumah saya. Pengirimannya aman dan karpet empuk.
+      Saya terkesan dengan karpet dari karpet.bangunan.co, nyaman dan sesuai
+      dengan desain musholla saya.
     response: >-
       Kami senang mendengar bahwa Anda puas dengan produk karpet kami. Terima
       kasih atas ulasannya!
